@@ -1,6 +1,15 @@
 {
   "images": [
     {
+      "name": "artillery",
+      "desc": "Native linux/arm64 container image for artillery",
+      "cat": "devops",
+      "version": "2.0.34",
+      "upstream": "artilleryio/artillery",
+      "issueLabel": "#2532",
+      "issueUrl": "https://github.com/artilleryio/artillery/issues/2532"
+    },
+    {
       "name": "asynqmon",
       "desc": "Web UI for monitoring Asynq Redis task queues",
       "cat": "devops",
@@ -8,6 +17,15 @@
       "upstream": "hibiken/asynqmon",
       "issueLabel": "#292",
       "issueUrl": "https://github.com/hibiken/asynqmon/issues/292"
+    },
+    {
+      "name": "bookkeeper",
+      "desc": "Native linux/arm64 container image for bookkeeper",
+      "cat": "devops",
+      "version": "4.18.1",
+      "upstream": "apache/bookkeeper",
+      "issueLabel": "PR #3658",
+      "issueUrl": "https://github.com/apache/bookkeeper/pull/3658"
     },
     {
       "name": "citus",
@@ -46,6 +64,15 @@
       "issueUrl": "https://github.com/mailhog/MailHog/pull/378"
     },
     {
+      "name": "mattermost",
+      "desc": "Native linux/arm64 container image for mattermost",
+      "cat": "devops",
+      "version": "11.11.6",
+      "upstream": "mattermost/mattermost",
+      "issueLabel": "#33799",
+      "issueUrl": "https://github.com/mattermost/mattermost/issues/33799"
+    },
+    {
       "name": "mediacms",
       "desc": "Self-hosted video and media CMS",
       "cat": "apps",
@@ -64,6 +91,15 @@
       "issueUrl": "https://github.com/arunbandari/mongo-gui/issues/135"
     },
     {
+      "name": "overleaf",
+      "desc": "Native linux/arm64 container image for overleaf",
+      "cat": "devops",
+      "version": "6.4.2",
+      "upstream": "overleaf/overleaf",
+      "issueLabel": "#127",
+      "issueUrl": "https://github.com/overleaf/toolkit/issues/127"
+    },
+    {
       "name": "pastefy",
       "desc": "Self-hosted code paste and snippet server",
       "cat": "apps",
@@ -73,6 +109,15 @@
       "issueUrl": "https://github.com/interaapps/pastefy/pull/133"
     },
     {
+      "name": "pgrouting",
+      "desc": "Native linux/arm64 container image for pgrouting",
+      "cat": "devops",
+      "version": "17.4",
+      "upstream": "pgRouting/docker-pgrouting",
+      "issueLabel": "#57",
+      "issueUrl": "https://github.com/pgRouting/docker-pgrouting/issues/57"
+    },
+    {
       "name": "postgis",
       "desc": "Spatial and geographic objects for PostgreSQL",
       "cat": "data",
@@ -80,6 +125,15 @@
       "upstream": "postgis/docker-postgis",
       "issueLabel": "#216",
       "issueUrl": "https://github.com/postgis/docker-postgis/issues/216"
+    },
+    {
+      "name": "prism",
+      "desc": "Native linux/arm64 container image for prism",
+      "cat": "devops",
+      "version": "5.16.0",
+      "upstream": "stoplightio/prism",
+      "issueLabel": "#2657",
+      "issueUrl": "https://github.com/stoplightio/prism/issues/2657"
     },
     {
       "name": "spectral",
@@ -98,6 +152,24 @@
       "upstream": "swagger-api/swagger-converter",
       "issueLabel": "PR #95",
       "issueUrl": "https://github.com/swagger-api/swagger-converter/pull/95"
+    },
+    {
+      "name": "taiga-back",
+      "desc": "Native linux/arm64 container image for taiga-back",
+      "cat": "devops",
+      "version": "6.10.2",
+      "upstream": "taigaio/taiga-back",
+      "issueLabel": "#126",
+      "issueUrl": "https://github.com/taigaio/taiga-docker/issues/126"
+    },
+    {
+      "name": "tooljet",
+      "desc": "Native linux/arm64 container image for tooljet",
+      "cat": "devops",
+      "version": "4.0.20-lts",
+      "upstream": "ToolJet/ToolJet",
+      "issueLabel": "#9867",
+      "issueUrl": "https://github.com/ToolJet/ToolJet/issues/9867"
     },
     {
       "name": "traefik-jwt-decode",
