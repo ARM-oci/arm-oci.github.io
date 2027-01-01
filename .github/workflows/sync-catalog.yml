@@ -1,0 +1,47 @@
+name: Sync Image Catalog from Monorepo
+
+on:
+  repository_dispatch:
+    types: [monorepo-updated]
+  schedule:
+    # Fallback sync every 6 hours even if repository_dispatch isn't configured
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: sync-catalog
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    name: Sync images.json from ARM-oci/arm-oci
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout website repository
+        uses: actions/checkout@v4
+
+      - name: Checkout ARM-oci/arm-oci monorepo
+        uses: actions/checkout@v4
+        with:
+          repository: ARM-oci/arm-oci
+          ref: main
+          path: _monorepo
+
+      - name: Regenerate images.json
+        run: python3 scripts/sync_images.py --monorepo _monorepo --output images.json
+
+      - name: Commit and push updated catalog
+        run: |
+          if git diff --quiet images.json; then
+            echo "images.json is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images.json
+          git commit -m "chore: sync image catalog from ARM-oci/arm-oci"
+          git push
